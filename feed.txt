@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
 <channel>
-  <title>Your RSS Feed Title</title>
-  <description>This is the description of your RSS feed</description>
-  <link>https://rssguide.neocities.org</link>
+  <title>Helena's Site</title>
+  <description>We do not yet know what a blog can do...</description>
+  <link>https://helenas.site/blog</link>
   <lastBuildDate>
     Thu, 10 Dec 2026 02:18:49 +0000
   </lastBuildDate>
