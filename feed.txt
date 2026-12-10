@@ -5,11 +5,22 @@
   <description>We do not yet know what a blog can do...</description>
   <link>https://helenas.site/blog</link>
   <lastBuildDate>
-    Thu, 10 Dec 2026 02:18:49 +0000
+    Thu, 10 Dec 2026 04:35:24 +0000
   </lastBuildDate>
   <ttl>20000</ttl>
 
-  <item>
+<item>
+    <title>Ricotta Cake</title>
+    <description>
+      That recipe that's on my fridge is now on the computer
+    </description>
+    <link>https://helenas.site/12926</link>
+    <pubDate>
+     Thu, 10 Dec 2026 04:35:24 +0000
+    </pubDate>
+  </item>  
+
+<item>
     <title><i>The Docks of New York</i></title>
     <description>
       Sternberg's...early style?
