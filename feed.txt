@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Your RSS Feed Title</title>
+  <description>This is the description of your RSS feed</description>
+  <link>https://rssguide.neocities.org</link>
+  <lastBuildDate>
+    Thu, 10 Dec 2026 02:18:49 +0000
+  </lastBuildDate>
+  <ttl>20000</ttl>
+
+  <item>
+    <title><i>The Docks of New York</i></title>
+    <description>
+      Sternberg's...early style?
+    </description>
+    <link>https://helenas.site/11226</link>
+    <pubDate>
+     Thu, 10 Dec 2026 02:18:49 +0000
+    </pubDate>
+  </item>
+
+</channel>
+</rss>
